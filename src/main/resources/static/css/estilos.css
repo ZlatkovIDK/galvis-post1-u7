@@ -1,0 +1,108 @@
+/* ── Reset y base ─────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f0f2f5;
+    color: #333;
+    min-height: 100vh;
+    padding: 2rem 1rem;
+}
+
+/* ── Contenedor ───────────────────────────────────────── */
+.container {
+    max-width: 950px;
+    margin: 0 auto;
+    background: #fff;
+    border-radius: 10px;
+    padding: 2rem 2.5rem;
+    box-shadow: 0 4px 18px rgba(0,0,0,.1);
+}
+
+h1 {
+    font-size: 1.7rem;
+    margin-bottom: 1.3rem;
+    color: #C62828;
+}
+
+/* ── Alerta de éxito ──────────────────────────────────── */
+.alert-success {
+    background: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+    border-radius: 6px;
+    padding: .75rem 1rem;
+    margin-bottom: 1.2rem;
+    font-weight: 500;
+}
+
+/* ── Botones generales ────────────────────────────────── */
+.btn {
+    display: inline-block;
+    padding: .45rem 1rem;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: .9rem;
+    cursor: pointer;
+    transition: opacity .2s;
+}
+.btn:hover { opacity: .85; }
+
+.btn-new    { background: #2E7D32; color: #fff; margin-bottom: 1.2rem; }
+.btn-edit   { background: #1565C0; color: #fff; margin-right: .35rem; }
+.btn-del    { background: #C62828; color: #fff; }
+.btn-save   { background: #C62828; color: #fff; border: none; font-size: .95rem; padding: .6rem 1.4rem; }
+.btn-cancel { background: #757575; color: #fff; padding: .6rem 1.2rem; }
+
+/* ── Tabla ────────────────────────────────────────────── */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: .93rem;
+    margin-top: .5rem;
+}
+
+thead tr { background: #C62828; color: #fff; }
+th, td   { padding: .7rem 1rem; text-align: left; border-bottom: 1px solid #e0e0e0; }
+tr:nth-child(even) { background: #fafafa; }
+tr:hover           { background: #fdecea; }
+
+.acciones { white-space: nowrap; }
+
+/* ── Formulario ───────────────────────────────────────── */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1.1rem;
+}
+
+.form-group label {
+    font-weight: 600;
+    margin-bottom: .35rem;
+    font-size: .92rem;
+}
+
+.form-group input,
+.form-group textarea {
+    padding: .5rem .8rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: .95rem;
+    font-family: inherit;
+    transition: border-color .2s;
+    resize: vertical;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #C62828;
+    box-shadow: 0 0 0 3px rgba(198,40,40,.15);
+}
+
+.form-actions {
+    display: flex;
+    gap: .8rem;
+    align-items: center;
+    margin-top: 1.3rem;
+}
